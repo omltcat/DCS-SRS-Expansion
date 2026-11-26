@@ -26,5 +26,10 @@ The server does not need to install this mod.
 
 Once in cockpit, click `Toggle Radio Overlay` in the SRS client window to tune these additional radios. 
 
+## How it Works
+SRS++ does not modify any existing DCS modules or SRS installation. It only leverages how SRS works: on DCS startup, SRS scans the `Mods\Aircraft` folder, in case any mod aircraft has specific SRS configs defined. This mod presents as such an "aircraft" to SRS, only that it contains configs for other aircraft that SRS will read and apply. 
+
+This way it will pass integrity checks and persist through DCS and SRS updates.
+
 ## Feedback
 If you want to see additional aircraft supported or encounter any problems, please [open an issue](https://github.com/omltcat/DCS-SRS-Expansion/issues).
